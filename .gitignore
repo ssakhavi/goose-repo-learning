@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Gitingest repo snapshots (can be very large)
+input/*.txt
+
+# Generated training content (user-specific)
+training/*/
